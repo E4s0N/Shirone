@@ -10,6 +10,7 @@ This is the llms.txt file for Tangkai's Blog. It provides a machine-readable dir
 - [Archive](https://tangkai.me/archive/): Chronological index of all published writings.
 
 ## Articles
+- [悬日题材拍摄全攻略](https://tangkai.me/posts/2026-12-23-悬日题材拍摄全攻略/)
 - [【1823】卒中责任血管定位诊断全攻略.ppt](https://tangkai.me/posts/2026-12-23-1823-卒中责任血管定位诊断全攻略-ppt/)
 - [急性缺血性卒中静脉溶栓：从急诊评估到血管再通的临床实战指南](https://tangkai.me/posts/2026-12-13-急性缺血性卒中静脉溶栓-从急诊评估到血管再通的临床实战指南/)
 - [溶栓前紧急降压，除了乌拉地尔，这些你都要知道！](https://tangkai.me/posts/2026-12-04-溶栓前紧急降压-除了乌拉地尔-这些你都要知道/)
